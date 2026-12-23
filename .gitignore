@@ -1,0 +1,10 @@
+# Virtual environment (≈ node_modules/)
+.venv/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Test & linter caches
+.pytest_cache/
+.ruff_cache/
